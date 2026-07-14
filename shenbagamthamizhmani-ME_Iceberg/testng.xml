@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Iceberg Suite" verbose="1" parallel="false" time-out="30000">
+    <test name="Iceberg Tests">
+        <classes>
+            <!-- Add all your test classes here -->
+            <class name="apTests.tests.FeedbackTests"/>
+            <!-- Example: <class name="apTests.tests.LoginTests"/> -->
+        </classes>
+    </test>
+</suite>
